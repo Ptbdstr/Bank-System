@@ -1,5 +1,5 @@
 # Bank-System
-As a  beginner in Data science and Machine Learning. I got introduced to python for various uses, with the case of programming backend systesms with Python
+As a  beginner in Data science and Machine Learning. I got introduced to python for various uses, with the case of programming backend systems with Python
 This is a system where customers can manage savings and current accounts,displaying this working features.
 - Each account has an account number, owner, and balance.
 - Customers can deposit, withdraw, and check their balance.
